@@ -1,20 +1,16 @@
 {
   "recent": [
     {
-      "url": "https://latent.space/p/canva",
-      "seenAt": "2026-11-30T15:30:23Z"
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "seenAt": "2026-12-02T13:54:55Z"
     },
     {
       "url": "https://ollama.com/blog/open-models-long-horizon-agents",
-      "seenAt": "2026-11-30T15:30:23Z"
+      "seenAt": "2026-12-02T13:54:55Z"
     },
     {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "seenAt": "2026-11-30T15:30:23Z"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "seenAt": "2026-12-01T06:54:27Z"
+      "url": "https://latent.space/p/canva",
+      "seenAt": "2026-12-02T13:54:55Z"
     }
   ],
   "lastItems": [
@@ -26,18 +22,18 @@
       "publishedAt": "2026-11-30T17:00:00Z"
     },
     {
-      "title": "How Canva Competes in the AI Era: Models, Evals \u0026 MCP",
-      "url": "https://latent.space/p/canva/",
-      "source": "Latent.Space",
-      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "publishedAt": "2026-11-30T15:00:00Z"
-    },
-    {
       "title": "Making open models work for long-horizon agentic workloads",
       "url": "https://ollama.com/blog/open-models-long-horizon-agents",
       "source": "Ollama",
       "summary": "Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.",
       "publishedAt": "2026-11-16T00:00:00Z"
+    },
+    {
+      "title": "How Canva Competes in the AI Era: Models, Evals \u0026 MCP",
+      "url": "https://latent.space/p/canva/",
+      "source": "Latent.Space",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "publishedAt": "2026-11-30T15:00:00Z"
     }
   ]
 }
