@@ -1,25 +1,25 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "seenAt": "2026-12-02T13:54:55Z"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates",
+      "seenAt": "2026-12-03T18:13:20Z"
     },
     {
       "url": "https://ollama.com/blog/open-models-long-horizon-agents",
-      "seenAt": "2026-12-02T13:54:55Z"
+      "seenAt": "2026-12-03T18:13:20Z"
     },
     {
-      "url": "https://latent.space/p/canva",
-      "seenAt": "2026-12-02T13:54:55Z"
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "seenAt": "2026-12-03T18:13:20Z"
     }
   ],
   "lastItems": [
     {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\"\u003eGoogle Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\"\u003eUpdate system instructions and tools mid-conversation while preserving your prompt cache.",
+      "publishedAt": "2026-12-03T18:00:00Z"
     },
     {
       "title": "Making open models work for long-horizon agentic workloads",
@@ -29,11 +29,11 @@
       "publishedAt": "2026-11-16T00:00:00Z"
     },
     {
-      "title": "How Canva Competes in the AI Era: Models, Evals \u0026 MCP",
-      "url": "https://latent.space/p/canva/",
-      "source": "Latent.Space",
-      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-      "publishedAt": "2026-11-30T15:00:00Z"
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00Z"
     }
   ]
 }
