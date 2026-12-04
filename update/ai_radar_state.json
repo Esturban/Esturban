@@ -11,22 +11,26 @@
     {
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "seenAt": "2026-12-03T18:13:20Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "seenAt": "2026-12-04T13:53:33Z"
     }
   ],
   "lastItems": [
-    {
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\"\u003eUpdate system instructions and tools mid-conversation while preserving your prompt cache.",
-      "publishedAt": "2026-12-03T18:00:00Z"
-    },
     {
       "title": "Making open models work for long-horizon agentic workloads",
       "url": "https://ollama.com/blog/open-models-long-horizon-agents",
       "source": "Ollama",
       "summary": "Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.",
       "publishedAt": "2026-11-16T00:00:00Z"
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\"\u003eUpdate system instructions and tools mid-conversation while preserving your prompt cache.",
+      "publishedAt": "2026-12-03T18:00:00Z"
     },
     {
       "title": "The demand for frontier intelligence",
