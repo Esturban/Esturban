@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "seenAt": "2026-12-04T13:53:33Z"
-    },
-    {
       "url": "https://ollama.com/blog/open-models-long-horizon-agents",
       "seenAt": "2026-12-04T23:16:15Z"
     },
@@ -15,6 +11,10 @@
     {
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "seenAt": "2026-12-04T23:16:15Z"
+    },
+    {
+      "url": "https://latent.space/p/canva",
+      "seenAt": "2026-12-05T22:42:37Z"
     }
   ],
   "lastItems": [
@@ -33,11 +33,11 @@
       "publishedAt": "2026-11-30T17:00:00Z"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "publishedAt": "2026-12-02T20:00:00Z"
+      "title": "How Canva Competes in the AI Era: Models, Evals \u0026 MCP",
+      "url": "https://latent.space/p/canva/",
+      "source": "Latent.Space",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "publishedAt": "2026-11-30T15:00:00Z"
     }
   ]
 }

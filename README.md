@@ -44,7 +44,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 - [Making open models work for long-horizon agentic workloads](https://ollama.com/blog/open-models-long-horizon-agents) (Ollama, 16 Nov 2026)
 - [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) (Google AI, 30 Nov 2026)
-- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) (OpenAI, 2 Dec 2026)
+- [How Canva Competes in the AI Era: Models, Evals & MCP](https://latent.space/p/canva/) (Latent.Space, 30 Nov 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 
