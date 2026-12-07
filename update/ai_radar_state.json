@@ -1,29 +1,25 @@
 {
   "recent": [
     {
-      "url": "https://ollama.com/blog/open-models-long-horizon-agents",
-      "seenAt": "2026-12-06T13:33:15Z"
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "seenAt": "2026-12-06T22:48:08Z"
     },
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "seenAt": "2026-12-06T13:33:15Z"
+      "seenAt": "2026-12-07T15:26:55Z"
     },
     {
-      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv",
-      "seenAt": "2026-12-06T13:33:15Z"
-    },
-    {
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "seenAt": "2026-12-06T22:48:08Z"
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "seenAt": "2026-12-07T15:26:55Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Making open models work for long-horizon agentic workloads",
-      "url": "https://ollama.com/blog/open-models-long-horizon-agents",
-      "source": "Ollama",
-      "summary": "Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.",
-      "publishedAt": "2026-11-16T00:00:00Z"
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\"\u003eGoogle Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "publishedAt": "2026-11-30T17:00:00Z"
     },
     {
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -33,11 +29,11 @@
       "publishedAt": "2026-12-06T05:37:01Z"
     },
     {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp\"\u003eGoogle Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00Z"
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "publishedAt": "2026-12-02T20:00:00Z"
     }
   ]
 }
