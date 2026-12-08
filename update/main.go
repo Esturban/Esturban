@@ -828,7 +828,7 @@ func writeMeta(b *strings.Builder, profile profileConfig) {
 	owner := githubOwner(profile.GitHubURL)
 	sourceURL := fmt.Sprintf("https://github.com/%s/%s/tree/main/update", owner, owner)
 	fmt.Fprintf(b,
-		"<sub>Live artifact. Go + GitHub Actions rewrites this every 6h and scores 6 AI feeds for recency and relevance. [Source](%s)</sub>\n",
+		"<sub>Live artifact. Go + GitHub Actions rewrites this daily and scores 6 AI feeds for recency and relevance. [Source](%s)</sub>\n",
 		sourceURL,
 	)
 }

@@ -48,4 +48,4 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 
-<sub>Live artifact. Go + GitHub Actions rewrites this every 6h and scores 6 AI feeds for recency and relevance. [Source](https://github.com/Esturban/Esturban/tree/main/update)</sub>
+<sub>Live artifact. Go + GitHub Actions rewrites this daily and scores 6 AI feeds for recency and relevance. [Source](https://github.com/Esturban/Esturban/tree/main/update)</sub>
