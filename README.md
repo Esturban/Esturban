@@ -42,7 +42,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
-- [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) (Google AI, 30 Nov 2026)
+- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) (Google AI, 7 Dec 2026)
 - [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/) (Latent.Space, 6 Dec 2026)
 - [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) (OpenAI, 2 Dec 2026)
 
