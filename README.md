@@ -34,7 +34,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## GitHub Snapshot
 
-![Public Repos](https://img.shields.io/badge/Public%20Repos-50-0969da?style=flat-square&labelColor=1f2328) ![Followers](https://img.shields.io/badge/Followers-17-0969da?style=flat-square&labelColor=1f2328) ![Following](https://img.shields.io/badge/Following-64-0969da?style=flat-square&labelColor=1f2328) ![Public Gists](https://img.shields.io/badge/Public%20Gists-12-0969da?style=flat-square&labelColor=1f2328) ![Total Stars](https://img.shields.io/badge/Total%20Stars-7-0969da?style=flat-square&labelColor=1f2328) ![Featured Stars](https://img.shields.io/badge/Featured%20Stars-3-0969da?style=flat-square&labelColor=1f2328)
+![Public Repos](https://img.shields.io/badge/Public%20Repos-52-0969da?style=flat-square&labelColor=1f2328) ![Followers](https://img.shields.io/badge/Followers-17-0969da?style=flat-square&labelColor=1f2328) ![Following](https://img.shields.io/badge/Following-64-0969da?style=flat-square&labelColor=1f2328) ![Public Gists](https://img.shields.io/badge/Public%20Gists-12-0969da?style=flat-square&labelColor=1f2328) ![Total Stars](https://img.shields.io/badge/Total%20Stars-7-0969da?style=flat-square&labelColor=1f2328) ![Featured Stars](https://img.shields.io/badge/Featured%20Stars-3-0969da?style=flat-square&labelColor=1f2328)
 
 <p align="left">
   <img width="72%" src="https://streak-stats.demolab.com/?background=00000000&currStreakLabel=1f2328&currStreakNum=1f2328&dates=8c959f&fire=0969da&hide_border=true&ring=0969da&sideLabels=57606a&sideNums=1f2328&theme=transparent&user=Esturban" alt="GitHub streak for Esturban" />
@@ -42,9 +42,9 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
+- [How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/) (Latent.Space, 8 Dec 2026)
 - [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) (Google AI, 7 Dec 2026)
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/) (Latent.Space, 6 Dec 2026)
-- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence) (OpenAI, 2 Dec 2026)
+- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) (OpenAI, 8 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 

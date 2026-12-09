@@ -1,23 +1,30 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "seenAt": "2026-12-07T15:26:55Z"
-    },
-    {
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "seenAt": "2026-12-07T15:26:55Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
       "seenAt": "2026-12-08T05:03:52Z"
     },
     {
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
       "seenAt": "2026-12-08T05:03:52Z"
+    },
+    {
+      "url": "https://latent.space/p/time-travel",
+      "seenAt": "2026-12-09T01:52:56Z"
+    },
+    {
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "seenAt": "2026-12-09T01:52:56Z"
     }
   ],
   "lastItems": [
+    {
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "source": "Latent.Space",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "publishedAt": "2026-12-08T15:00:00Z"
+    },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -26,18 +33,11 @@
       "publishedAt": "2026-12-07T18:00:00Z"
     },
     {
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "source": "Latent.Space",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "publishedAt": "2026-12-06T05:37:01Z"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
       "source": "OpenAI",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "publishedAt": "2026-12-02T20:00:00Z"
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00Z"
     }
   ]
 }
