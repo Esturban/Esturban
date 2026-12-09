@@ -1,30 +1,23 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "seenAt": "2026-12-08T05:03:52Z"
-    },
-    {
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "seenAt": "2026-12-08T05:03:52Z"
-    },
-    {
       "url": "https://latent.space/p/time-travel",
       "seenAt": "2026-12-09T01:52:56Z"
     },
     {
       "url": "https://openai.com/index/millennium-expands-openai-access",
       "seenAt": "2026-12-09T01:52:56Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "seenAt": "2026-12-09T17:57:06Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "seenAt": "2026-12-09T17:57:06Z"
     }
   ],
   "lastItems": [
-    {
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "url": "https://latent.space/p/time-travel/",
-      "source": "Latent.Space",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "publishedAt": "2026-12-08T15:00:00Z"
-    },
     {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -33,11 +26,17 @@
       "publishedAt": "2026-12-07T18:00:00Z"
     },
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "publishedAt": "2026-12-08T05:00:00Z"
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "source": "Latent.Space",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "publishedAt": "2026-12-08T15:00:00Z"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-08T20:06:21Z"
     }
   ]
 }
