@@ -1,29 +1,31 @@
 {
   "recent": [
     {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "seenAt": "2026-12-10T19:44:10Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/color-speech",
+      "seenAt": "2026-12-10T19:44:10Z"
+    },
+    {
       "url": "https://latent.space/p/time-travel",
-      "seenAt": "2026-12-09T01:52:56Z"
-    },
-    {
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "seenAt": "2026-12-09T01:52:56Z"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "seenAt": "2026-12-09T17:57:06Z"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "seenAt": "2026-12-09T17:57:06Z"
+      "seenAt": "2026-12-10T19:44:10Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\"\u003eGoogle is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "publishedAt": "2026-12-07T18:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "publishedAt": "2026-12-09T22:30:00Z"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00Z"
     },
     {
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
@@ -31,12 +33,6 @@
       "source": "Latent.Space",
       "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
       "publishedAt": "2026-12-08T15:00:00Z"
-    },
-    {
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-08T20:06:21Z"
     }
   ]
 }

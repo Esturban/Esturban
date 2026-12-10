@@ -42,9 +42,9 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
-- [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) (Google AI, 7 Dec 2026)
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) (Google AI, 9 Dec 2026)
+- [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) (Hugging Face, 10 Dec 2026)
 - [How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/) (Latent.Space, 8 Dec 2026)
-- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) (Hugging Face, 8 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 
