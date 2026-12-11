@@ -2,15 +2,15 @@
   "recent": [
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "seenAt": "2026-12-10T19:44:10Z"
+      "seenAt": "2026-12-11T20:56:50Z"
+    },
+    {
+      "url": "https://latent.space/p/lovable",
+      "seenAt": "2026-12-11T20:56:50Z"
     },
     {
       "url": "https://huggingface.co/blog/color-speech",
-      "seenAt": "2026-12-10T19:44:10Z"
-    },
-    {
-      "url": "https://latent.space/p/time-travel",
-      "seenAt": "2026-12-10T19:44:10Z"
+      "seenAt": "2026-12-11T20:56:50Z"
     }
   ],
   "lastItems": [
@@ -22,17 +22,17 @@
       "publishedAt": "2026-12-09T22:30:00Z"
     },
     {
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "source": "Latent.Space",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "publishedAt": "2026-12-10T21:51:50Z"
+    },
+    {
       "title": "Accelerating Color’s beta development with open models",
       "url": "https://huggingface.co/blog/color-speech",
       "source": "Hugging Face",
       "publishedAt": "2026-12-10T00:00:00Z"
-    },
-    {
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "url": "https://latent.space/p/time-travel/",
-      "source": "Latent.Space",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "publishedAt": "2026-12-08T15:00:00Z"
     }
   ]
 }

@@ -43,8 +43,8 @@ I build AI, data, and automation systems for founders and teams who need messy i
 ## AI Radar
 
 - [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) (Google AI, 9 Dec 2026)
+- [Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable/) (Latent.Space, 10 Dec 2026)
 - [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech) (Hugging Face, 10 Dec 2026)
-- [How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/) (Latent.Space, 8 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 
