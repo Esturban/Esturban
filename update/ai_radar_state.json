@@ -1,20 +1,16 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "seenAt": "2026-12-11T20:56:50Z"
+      "url": "https://latent.space/p/time-travel",
+      "seenAt": "2026-12-12T19:42:16Z"
     },
     {
-      "url": "https://latent.space/p/lovable",
-      "seenAt": "2026-12-11T20:56:50Z"
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "seenAt": "2026-12-13T19:08:02Z"
     },
     {
       "url": "https://huggingface.co/blog/color-speech",
-      "seenAt": "2026-12-11T20:56:50Z"
-    },
-    {
-      "url": "https://latent.space/p/time-travel",
-      "seenAt": "2026-12-12T19:42:16Z"
+      "seenAt": "2026-12-13T19:08:02Z"
     }
   ],
   "lastItems": [
@@ -26,17 +22,17 @@
       "publishedAt": "2026-12-09T22:30:00Z"
     },
     {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T00:00:00Z"
-    },
-    {
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
       "url": "https://latent.space/p/time-travel/",
       "source": "Latent.Space",
       "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
       "publishedAt": "2026-12-08T15:00:00Z"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-10T00:00:00Z"
     }
   ]
 }
