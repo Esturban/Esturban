@@ -43,7 +43,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 ## AI Radar
 
 - [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) (Google AI, 15 Dec 2026)
-- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) (Hugging Face, 15 Dec 2026)
+- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) (OpenAI, 16 Dec 2026)
 - [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](https://latent.space/p/harbor/) (Latent.Space, 15 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
