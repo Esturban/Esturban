@@ -1,38 +1,38 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "seenAt": "2026-12-14T20:56:21Z"
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "seenAt": "2026-12-16T00:24:48Z"
     },
     {
-      "url": "https://latent.space/p/time-travel",
-      "seenAt": "2026-12-14T20:56:21Z"
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "seenAt": "2026-12-16T00:24:48Z"
     },
     {
-      "url": "https://huggingface.co/blog/color-speech",
-      "seenAt": "2026-12-14T20:56:21Z"
+      "url": "https://latent.space/p/harbor",
+      "seenAt": "2026-12-16T00:24:48Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "publishedAt": "2026-12-09T22:30:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp\"\u003eSee how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "publishedAt": "2026-12-15T17:30:00Z"
     },
     {
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "url": "https://latent.space/p/time-travel/",
-      "source": "Latent.Space",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "publishedAt": "2026-12-08T15:00:00Z"
-    },
-    {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "source": "Hugging Face",
-      "publishedAt": "2026-12-10T00:00:00Z"
+      "publishedAt": "2026-12-15T15:13:08Z"
+    },
+    {
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "source": "Latent.Space",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "publishedAt": "2026-12-15T21:51:03Z"
     }
   ]
 }
