@@ -11,6 +11,10 @@
     {
       "url": "https://latent.space/p/harbor",
       "seenAt": "2026-12-16T00:24:48Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "seenAt": "2026-12-16T15:25:31Z"
     }
   ],
   "lastItems": [
@@ -22,10 +26,11 @@
       "publishedAt": "2026-12-15T17:30:00Z"
     },
     {
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-15T15:13:08Z"
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "publishedAt": "2026-12-16T00:00:00Z"
     },
     {
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
