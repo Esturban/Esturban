@@ -1,18 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "seenAt": "2026-12-16T00:24:48Z"
-    },
-    {
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "seenAt": "2026-12-16T00:24:48Z"
-    },
-    {
-      "url": "https://latent.space/p/harbor",
-      "seenAt": "2026-12-16T00:24:48Z"
-    },
-    {
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "seenAt": "2026-12-16T15:25:31Z"
     },
@@ -23,6 +11,14 @@
     {
       "url": "https://huggingface.co/blog/color-speech",
       "seenAt": "2026-12-16T23:04:17Z"
+    },
+    {
+      "url": "https://latent.space/p/dyno",
+      "seenAt": "2026-12-17T10:59:05Z"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "seenAt": "2026-12-17T10:59:05Z"
     }
   ],
   "lastItems": [
@@ -34,17 +30,18 @@
       "publishedAt": "2026-12-16T16:00:00Z"
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eDiscover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.\u003c/p\u003e",
-      "publishedAt": "2026-12-16T00:00:00Z"
+      "title": "🔬 A GPU for Biology — Adrian Veres \u0026 Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno/",
+      "source": "Latent.Space",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "publishedAt": "2026-12-17T02:22:56Z"
     },
     {
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-10T00:00:00Z"
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eDiscover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.\u003c/p\u003e",
+      "publishedAt": "2026-12-17T00:00:00Z"
     }
   ]
 }
