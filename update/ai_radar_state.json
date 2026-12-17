@@ -1,10 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "seenAt": "2026-12-16T15:25:31Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
       "seenAt": "2026-12-16T23:04:17Z"
     },
@@ -19,29 +15,40 @@
     {
       "url": "https://openai.com/business/customer-stories/perfectted",
       "seenAt": "2026-12-17T10:59:05Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "seenAt": "2026-12-17T20:35:22Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "seenAt": "2026-12-17T20:35:22Z"
+    },
+    {
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "seenAt": "2026-12-17T20:35:22Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\"\u003eGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "publishedAt": "2026-12-16T16:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\"\u003eBuild private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00Z"
     },
     {
-      "title": "🔬 A GPU for Biology — Adrian Veres \u0026 Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno/",
-      "source": "Latent.Space",
-      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "publishedAt": "2026-12-17T02:22:56Z"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eDiscover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.\u003c/p\u003e",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
       "publishedAt": "2026-12-17T00:00:00Z"
+    },
+    {
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "source": "Latent.Space",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "publishedAt": "2026-12-17T15:00:00Z"
     }
   ]
 }
