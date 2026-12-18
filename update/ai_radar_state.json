@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "seenAt": "2026-12-16T23:04:17Z"
-    },
-    {
-      "url": "https://huggingface.co/blog/color-speech",
-      "seenAt": "2026-12-16T23:04:17Z"
-    },
-    {
       "url": "https://latent.space/p/dyno",
       "seenAt": "2026-12-17T10:59:05Z"
     },
@@ -27,6 +19,14 @@
     {
       "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
       "seenAt": "2026-12-17T20:35:22Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "seenAt": "2026-12-18T10:35:35Z"
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-conjectures",
+      "seenAt": "2026-12-18T10:35:35Z"
     }
   ],
   "lastItems": [
@@ -38,17 +38,17 @@
       "publishedAt": "2026-12-17T17:00:00Z"
     },
     {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face",
-      "publishedAt": "2026-12-17T00:00:00Z"
+      "publishedAt": "2026-12-17T17:52:43Z"
     },
     {
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "title": "Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
       "source": "Latent.Space",
-      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "publishedAt": "2026-12-17T15:00:00Z"
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "publishedAt": "2026-12-18T03:39:31Z"
     }
   ]
 }
