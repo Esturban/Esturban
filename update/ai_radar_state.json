@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://latent.space/p/dyno",
-      "seenAt": "2026-12-17T10:59:05Z"
-    },
-    {
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "seenAt": "2026-12-17T10:59:05Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
       "seenAt": "2026-12-17T20:35:22Z"
     },
@@ -27,28 +19,40 @@
     {
       "url": "https://latent.space/p/ainews-claude-conjectures",
       "seenAt": "2026-12-18T10:35:35Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "seenAt": "2026-12-18T20:32:58Z"
+    },
+    {
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "seenAt": "2026-12-18T20:32:58Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "seenAt": "2026-12-18T20:32:58Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\"\u003eBuild private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "publishedAt": "2026-12-17T17:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\"\u003eGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00Z"
     },
     {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face",
-      "publishedAt": "2026-12-17T17:52:43Z"
-    },
-    {
-      "title": "Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
       "source": "Latent.Space",
-      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "publishedAt": "2026-12-18T03:39:31Z"
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publishedAt": "2026-12-18T17:59:00Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-18T00:00:00Z"
     }
   ]
 }
