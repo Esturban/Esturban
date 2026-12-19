@@ -1,18 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "seenAt": "2026-12-17T20:35:22Z"
-    },
-    {
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "seenAt": "2026-12-17T20:35:22Z"
-    },
-    {
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
-      "seenAt": "2026-12-17T20:35:22Z"
-    },
-    {
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "seenAt": "2026-12-18T10:35:35Z"
     },
@@ -31,9 +19,24 @@
     {
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "seenAt": "2026-12-18T20:32:58Z"
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "seenAt": "2026-12-19T10:04:27Z"
+    },
+    {
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "seenAt": "2026-12-19T10:04:27Z"
     }
   ],
   "lastItems": [
+    {
+      "title": "Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "source": "Latent.Space",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publishedAt": "2026-12-19T06:17:33Z"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -42,16 +45,10 @@
       "publishedAt": "2026-12-16T16:00:00Z"
     },
     {
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "url": "https://latent.space/p/databricks-unity-ontology/",
-      "source": "Latent.Space",
-      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-      "publishedAt": "2026-12-18T17:59:00Z"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\u003c/p\u003e",
       "publishedAt": "2026-12-18T00:00:00Z"
     }
   ]
