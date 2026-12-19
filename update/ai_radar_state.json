@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "seenAt": "2026-12-18T10:35:35Z"
-    },
-    {
-      "url": "https://latent.space/p/ainews-claude-conjectures",
-      "seenAt": "2026-12-18T10:35:35Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
       "seenAt": "2026-12-18T20:32:58Z"
     },
@@ -27,6 +19,10 @@
     {
       "url": "https://openai.com/index/faster-inference-with-etched",
       "seenAt": "2026-12-19T10:04:27Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "seenAt": "2026-12-19T19:51:06Z"
     }
   ],
   "lastItems": [
@@ -38,11 +34,11 @@
       "publishedAt": "2026-12-19T06:17:33Z"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\"\u003eGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "publishedAt": "2026-12-16T16:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\"\u003eBuild private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00Z"
     },
     {
       "title": "From better models to faster inference with Etched",
