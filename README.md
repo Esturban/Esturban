@@ -42,8 +42,8 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
-- [Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/) (Latent.Space, 19 Dec 2026)
 - [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) (Google AI, 17 Dec 2026)
+- [Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/) (Latent.Space, 19 Dec 2026)
 - [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) (OpenAI, 18 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
