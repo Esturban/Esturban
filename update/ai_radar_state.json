@@ -1,19 +1,30 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "seenAt": "2026-12-20T20:06:38Z"
-    },
-    {
       "url": "https://latent.space/p/ainews-gpt-live-1-2",
       "seenAt": "2026-12-21T11:52:14Z"
     },
     {
       "url": "https://openai.com/index/faster-inference-with-etched",
       "seenAt": "2026-12-21T11:52:14Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "seenAt": "2026-12-21T23:03:01Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "seenAt": "2026-12-21T23:03:01Z"
     }
   ],
   "lastItems": [
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eMeet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\u003c/p\u003e",
+      "publishedAt": "2026-12-21T00:00:00Z"
+    },
     {
       "title": "Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
@@ -22,18 +33,11 @@
       "publishedAt": "2026-12-19T06:17:33Z"
     },
     {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\"\u003eGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "publishedAt": "2026-12-16T16:00:00Z"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\u003c/p\u003e",
-      "publishedAt": "2026-12-18T00:00:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"\u003eHere are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00Z"
     }
   ]
 }
