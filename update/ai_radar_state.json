@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://latent.space/p/ainews-gpt-live-1-2",
-      "seenAt": "2026-12-21T11:52:14Z"
-    },
-    {
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "seenAt": "2026-12-21T11:52:14Z"
-    },
-    {
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "seenAt": "2026-12-21T23:03:01Z"
     },
@@ -19,29 +11,41 @@
     {
       "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
       "seenAt": "2026-12-22T11:39:49Z"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "seenAt": "2026-12-22T21:29:27Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "seenAt": "2026-12-22T21:29:27Z"
+    },
+    {
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "seenAt": "2026-12-22T21:29:27Z"
     }
   ],
   "lastItems": [
     {
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp\"\u003eHere are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "publishedAt": "2026-12-21T16:00:00Z"
-    },
-    {
-      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "source": "Latent.Space",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "publishedAt": "2026-12-21T19:58:55Z"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "OpenAI",
-      "summary": "\u003cp\u003eMeet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\u003c/p\u003e",
-      "publishedAt": "2026-12-21T00:00:00Z"
+      "summary": "\u003cp\u003eExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\u003c/p\u003e",
+      "publishedAt": "2026-12-22T19:00:00Z"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp\"\u003eGemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00Z"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46Z"
     }
   ]
 }
