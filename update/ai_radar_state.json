@@ -1,18 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "seenAt": "2026-12-22T21:29:27Z"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "seenAt": "2026-12-22T21:29:27Z"
-    },
-    {
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "seenAt": "2026-12-22T21:29:27Z"
-    },
-    {
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "seenAt": "2026-12-23T21:21:14Z"
     },
@@ -23,29 +11,41 @@
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "seenAt": "2026-12-23T21:21:14Z"
+    },
+    {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "seenAt": "2026-12-24T11:30:52Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "seenAt": "2026-12-24T11:30:52Z"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "seenAt": "2026-12-24T11:30:52Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eMeet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\u003c/p\u003e",
-      "publishedAt": "2026-12-21T00:00:00Z"
-    },
-    {
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "url": "https://latent.space/p/openai-agentic-modes/",
+      "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
       "source": "Latent.Space",
-      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "publishedAt": "2026-12-23T15:00:00Z"
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "publishedAt": "2026-12-24T08:09:05Z"
     },
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "publishedAt": "2026-12-09T22:30:00Z"
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp\"\u003eBuild private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00Z"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\u003c/p\u003e",
+      "publishedAt": "2026-12-22T19:00:00Z"
     }
   ]
 }
