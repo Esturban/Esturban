@@ -11,6 +11,10 @@
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "seenAt": "2026-12-25T11:34:03Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "seenAt": "2026-12-25T21:20:19Z"
     }
   ],
   "lastItems": [
@@ -22,18 +26,18 @@
       "publishedAt": "2026-12-24T08:09:05Z"
     },
     {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\u003c/p\u003e",
-      "publishedAt": "2026-12-22T19:00:00Z"
-    },
-    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI",
       "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "publishedAt": "2026-12-09T22:30:00Z"
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eMeet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\u003c/p\u003e",
+      "publishedAt": "2026-12-21T00:00:00Z"
     }
   ]
 }
