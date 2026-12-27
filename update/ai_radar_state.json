@@ -1,20 +1,20 @@
 {
   "recent": [
     {
-      "url": "https://latent.space/p/ainews-agent-oversight",
-      "seenAt": "2026-12-26T12:03:14Z"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "seenAt": "2026-12-26T12:03:14Z"
-    },
-    {
       "url": "https://latent.space/p/goodfire-2",
       "seenAt": "2026-12-27T11:11:43Z"
     },
     {
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "seenAt": "2026-12-27T11:11:43Z"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "seenAt": "2026-12-27T20:41:08Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "seenAt": "2026-12-27T20:41:08Z"
     }
   ],
   "lastItems": [
@@ -26,18 +26,17 @@
       "publishedAt": "2026-12-26T23:44:20Z"
     },
     {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "publishedAt": "2026-12-27T14:50:31Z"
+    },
+    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "Google AI",
       "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "publishedAt": "2026-12-09T22:30:00Z"
-    },
-    {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eMeet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.\u003c/p\u003e",
-      "publishedAt": "2026-12-21T00:00:00Z"
     }
   ]
 }
