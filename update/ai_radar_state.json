@@ -1,25 +1,29 @@
 {
   "recent": [
     {
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "seenAt": "2026-12-25T21:20:19Z"
-    },
-    {
       "url": "https://latent.space/p/ainews-agent-oversight",
       "seenAt": "2026-12-26T12:03:14Z"
     },
     {
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "seenAt": "2026-12-26T12:03:14Z"
+    },
+    {
+      "url": "https://latent.space/p/goodfire-2",
+      "seenAt": "2026-12-27T11:11:43Z"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "seenAt": "2026-12-27T11:11:43Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
       "source": "Latent.Space",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "publishedAt": "2026-12-24T08:09:05Z"
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "publishedAt": "2026-12-26T23:44:20Z"
     },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
