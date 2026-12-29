@@ -1,19 +1,34 @@
 {
   "recent": [
     {
-      "url": "https://latent.space/p/goodfire-2",
-      "seenAt": "2026-12-28T13:11:19Z"
-    },
-    {
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
       "seenAt": "2026-12-29T00:38:04Z"
     },
     {
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "seenAt": "2026-12-29T00:38:04Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "seenAt": "2026-12-29T22:14:17Z"
+    },
+    {
+      "url": "https://latent.space/p/goodfire-2",
+      "seenAt": "2026-12-29T22:14:17Z"
+    },
+    {
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "seenAt": "2026-12-29T22:14:17Z"
     }
   ],
   "lastItems": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00Z"
+    },
     {
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
@@ -22,18 +37,10 @@
       "publishedAt": "2026-12-26T23:44:20Z"
     },
     {
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\"\u003eSee how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
-      "publishedAt": "2026-12-28T16:00:00Z"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\u003c/p\u003e",
-      "publishedAt": "2026-12-22T19:00:00Z"
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "publishedAt": "2026-12-27T14:50:31Z"
     }
   ]
 }
