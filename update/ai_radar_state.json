@@ -1,16 +1,16 @@
 {
   "recent": [
     {
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "seenAt": "2026-12-27T20:41:08Z"
-    },
-    {
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "seenAt": "2026-12-27T20:41:08Z"
-    },
-    {
       "url": "https://latent.space/p/goodfire-2",
       "seenAt": "2026-12-28T13:11:19Z"
+    },
+    {
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "seenAt": "2026-12-29T00:38:04Z"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "seenAt": "2026-12-29T00:38:04Z"
     }
   ],
   "lastItems": [
@@ -22,17 +22,18 @@
       "publishedAt": "2026-12-26T23:44:20Z"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind",
-      "publishedAt": "2026-12-27T14:50:31Z"
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp\"\u003eSee how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "publishedAt": "2026-12-28T16:00:00Z"
     },
     {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp\"\u003eUse your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "publishedAt": "2026-12-09T22:30:00Z"
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eExplore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.\u003c/p\u003e",
+      "publishedAt": "2026-12-22T19:00:00Z"
     }
   ]
 }
