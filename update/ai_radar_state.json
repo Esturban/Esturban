@@ -1,14 +1,6 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "seenAt": "2026-12-29T00:38:04Z"
-    },
-    {
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "seenAt": "2026-12-29T00:38:04Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
       "seenAt": "2026-12-29T22:14:17Z"
     },
@@ -19,6 +11,10 @@
     {
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "seenAt": "2026-12-29T22:14:17Z"
+    },
+    {
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "seenAt": "2026-12-30T11:55:07Z"
     }
   ],
   "lastItems": [
@@ -30,11 +26,11 @@
       "publishedAt": "2026-12-29T15:00:00Z"
     },
     {
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://latent.space/p/goodfire-2/",
+      "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
       "source": "Latent.Space",
-      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "publishedAt": "2026-12-26T23:44:20Z"
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "publishedAt": "2026-12-24T08:09:05Z"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",

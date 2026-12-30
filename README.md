@@ -43,7 +43,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 ## AI Radar
 
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) (Google AI, 29 Dec 2026)
-- [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) (Latent.Space, 26 Dec 2026)
+- [Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://latent.space/p/ainews-agent-oversight/) (Latent.Space, 24 Dec 2026)
 - [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) (DeepMind, 27 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
