@@ -15,16 +15,13 @@
     {
       "url": "https://latent.space/p/ainews-agent-oversight",
       "seenAt": "2026-12-30T11:55:07Z"
+    },
+    {
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "seenAt": "2026-12-30T22:07:33Z"
     }
   ],
   "lastItems": [
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "publishedAt": "2026-12-29T15:00:00Z"
-    },
     {
       "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "url": "https://latent.space/p/ainews-agent-oversight/",
@@ -33,10 +30,18 @@
       "publishedAt": "2026-12-24T08:09:05Z"
     },
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind",
-      "publishedAt": "2026-12-27T14:50:31Z"
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00Z"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "summary": "\u003cp\u003eOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\u003c/p\u003e",
+      "publishedAt": "2026-12-18T00:00:00Z"
     }
   ]
 }
