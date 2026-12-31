@@ -11,6 +11,10 @@
     {
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
       "seenAt": "2026-12-31T12:22:34Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "seenAt": "2026-12-31T21:53:04Z"
     }
   ],
   "lastItems": [
@@ -29,11 +33,10 @@
       "publishedAt": "2026-12-29T15:00:00Z"
     },
     {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "summary": "\u003cp\u003eOpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.\u003c/p\u003e",
-      "publishedAt": "2026-12-18T00:00:00Z"
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "publishedAt": "2026-12-30T00:00:00Z"
     }
   ]
 }
