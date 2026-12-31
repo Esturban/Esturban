@@ -40,7 +40,7 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
-- [Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://latent.space/p/ainews-agent-oversight/) (Latent.Space, 24 Dec 2026)
+- [How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) (Latent.Space, 30 Dec 2026)
 - [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) (Google AI, 29 Dec 2026)
 - [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) (OpenAI, 18 Dec 2026)
 

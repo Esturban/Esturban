@@ -1,33 +1,25 @@
 {
   "recent": [
     {
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "seenAt": "2026-12-29T22:14:17Z"
-    },
-    {
-      "url": "https://latent.space/p/goodfire-2",
-      "seenAt": "2026-12-29T22:14:17Z"
-    },
-    {
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "seenAt": "2026-12-29T22:14:17Z"
-    },
-    {
-      "url": "https://latent.space/p/ainews-agent-oversight",
-      "seenAt": "2026-12-30T11:55:07Z"
-    },
-    {
       "url": "https://openai.com/index/faster-inference-with-etched",
       "seenAt": "2026-12-30T22:07:33Z"
+    },
+    {
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "seenAt": "2026-12-31T12:22:34Z"
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "seenAt": "2026-12-31T12:22:34Z"
     }
   ],
   "lastItems": [
     {
-      "title": "Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "source": "Latent.Space",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "publishedAt": "2026-12-24T08:09:05Z"
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "publishedAt": "2026-12-30T22:45:31Z"
     },
     {
       "title": "60 of our biggest announcements in 2026",
