@@ -1,36 +1,32 @@
 {
   "recent": [
     {
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "seenAt": "2026-12-30T22:07:33Z"
-    },
-    {
-      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
-      "seenAt": "2026-12-31T12:22:34Z"
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "seenAt": "2026-12-31T21:53:04Z"
     },
     {
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "seenAt": "2026-12-31T12:22:34Z"
+      "seenAt": "2027-01-01T12:52:04Z"
     },
     {
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "seenAt": "2026-12-31T21:53:04Z"
+      "url": "https://latent.space/p/goodfire-2",
+      "seenAt": "2027-01-01T12:52:04Z"
     }
   ],
   "lastItems": [
-    {
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-      "source": "Latent.Space",
-      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-      "publishedAt": "2026-12-30T22:45:31Z"
-    },
     {
       "title": "60 of our biggest announcements in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
       "source": "Google AI",
       "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "publishedAt": "2026-12-29T15:00:00Z"
+    },
+    {
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "Latent.Space",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "publishedAt": "2026-12-26T23:44:20Z"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
