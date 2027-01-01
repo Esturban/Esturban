@@ -42,9 +42,9 @@ I build AI, data, and automation systems for founders and teams who need messy i
 
 ## AI Radar
 
-- [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) (Google AI, 29 Dec 2026)
 - [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) (Latent.Space, 26 Dec 2026)
-- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (Hugging Face, 30 Dec 2026)
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery) (Hugging Face, 31 Dec 2026)
+- [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/) (Google AI, 29 Dec 2026)
 
 Benchmark pulse: I check [LiveBench](https://livebench.ai) daily.
 

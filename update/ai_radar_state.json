@@ -1,26 +1,19 @@
 {
   "recent": [
     {
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "seenAt": "2026-12-31T21:53:04Z"
-    },
-    {
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
       "seenAt": "2027-01-01T12:52:04Z"
     },
     {
       "url": "https://latent.space/p/goodfire-2",
       "seenAt": "2027-01-01T12:52:04Z"
+    },
+    {
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "seenAt": "2027-01-01T22:17:04Z"
     }
   ],
   "lastItems": [
-    {
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "source": "Google AI",
-      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "publishedAt": "2026-12-29T15:00:00Z"
-    },
     {
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
@@ -32,7 +25,14 @@
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "source": "Hugging Face",
-      "publishedAt": "2026-12-30T00:00:00Z"
+      "publishedAt": "2026-12-31T00:00:00Z"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "summary": "\u003cimg src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\"\u003eA month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "publishedAt": "2026-12-29T15:00:00Z"
     }
   ]
 }
